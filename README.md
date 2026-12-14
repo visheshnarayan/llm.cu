@@ -1,5 +1,9 @@
 # llm.cu
 
+<p align="center">
+  <img src="diagrams/hero.jpg" alt="llm.cu — Hand-Written CUDA Kernels for Qwen3 1.7B" width="820"/>
+</p>
+
 A from-scratch CUDA inference and LoRA fine-tuning engine for **Qwen3 1.7B** with every kernel written by hand in CUDA.
 
 Benchmarked on **RTX A5000** (24 GB, sm_86, CUDA 12.6.3).
@@ -43,6 +47,10 @@ At small sequence lengths, INT8 is *slower* than FP16 (67.7 ms vs 52.2 ms) — d
 ---
 
 ## Kernels
+
+<p align="center">
+  <img src="diagrams/workflow_inference.jpg" alt="CUDA Inference Pipeline & Matmul Backends" width="820"/>
+</p>
 
 **Inference:**
 - Embedding lookup
@@ -103,6 +111,10 @@ python python/verify.py
 ```
 
 ## LoRA Fine-tuning
+
+<p align="center">
+  <img src="diagrams/workflow_lora_training.jpg" alt="From-Scratch CUDA LoRA Fine-Tuning & Backward Pass" width="820"/>
+</p>
 
 ```bash
 # Tokenize a training corpus
